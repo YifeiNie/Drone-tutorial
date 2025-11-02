@@ -39,5 +39,3 @@
 ## Flashing
 - You can use [Betaflight Configurator](https://betaflight.com/download) to flash (firmware user recommended!)
 - You can also use [STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html) to flash (developer recommended!)
-## Secondary development
-- There is a brief introduction and develop guidance (in Chinese) in `./src/main/offboard/README.md`
